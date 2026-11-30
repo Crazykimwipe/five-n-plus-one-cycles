@@ -37,4 +37,4 @@ node audit.mjs 1 2
 
 上の表の数字は C++ 実装で得たものです。Node.js 版では異なる丸め単位と多倍長演算で同じ範囲を検算するため、途中の分類個数は異なります。さらに別の方法で「最小の奇数の範囲を絞って直接追う」検証器も用意し、8,650奇数項までを確認しました。[C++ での再現と直接法](README.md#reproduce) · [公開 CI](https://github.com/Crazykimwipe/five-n-plus-one-cycles/actions)
 
-Simons の2008年の論文には、局所最小点の個数と最小要素への条件を使った既存の下界があります。本結果は局所最小点の個数を制限しません。先行研究との関係と調査範囲は英語版に記録しました。[Simons の原論文、第4節](https://www.impan.pl/shop/publication/transaction/download/product/82891?download.pdf=) · [出典と調査範囲](README.md#sources-and-scope)
+Simons の2008年の論文は第4.1節で最小要素が $10^6$ を超えると仮定し、系10で局所最小点が22個から61個の場合に同じ **21,306** という下界を与えています。局所最小点が少ない場合についてはさらに強い下界も得ています。今回の計算で、最小要素の大きさと局所最小点の個数に制限を置かずに21,306を示せました。[Simons の原論文、第4節](https://www.impan.pl/shop/publication/transaction/download/product/82891?download.pdf=) · [出典と調査範囲](README.md#sources-and-scope)
