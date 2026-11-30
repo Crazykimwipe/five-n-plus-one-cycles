@@ -4,5 +4,6 @@ title: "A finite lower bound on the odd period of a positive 5n+1 cycle"
 authors:
   - name: Crazykimwipe
 version: 1.0.0
+doi: "10.5281/zenodo.24687733"
 date-released: 2026-11-30
 repository-code: "https://github.com/Crazykimwipe/five-n-plus-one-cycles"

@@ -2,6 +2,8 @@
 
 **Any positive integer cycle other than the three known ones has at least 21,306 odd terms and at least 70,777 steps of the ordinary map.** Whether any further cycle exists remains open.
 
+[Archived release and citation (Zenodo DOI)](https://doi.org/10.5281/zenodo.24687733) · [Reproduce the computation](#reproduce)
+
 奇数なら $5n+1$、偶数なら $n/2$ に進みます。既知の3周期以外があるとすれば、一周する間に少なくとも **21,306個の奇数**が現れます。大きな数に達した軌道についても、発散するという仮定は使いません。[日本語の証明](README.ja.md)
 
 | Convention | What one step does | Lower bound on the least period of a further cycle |
