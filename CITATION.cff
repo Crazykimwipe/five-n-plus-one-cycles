@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite the archived release when using these bounds."
+title: "A finite lower bound on the odd period of a positive 5n+1 cycle"
+authors:
+  - name: Crazykimwipe
+version: 1.0.0
+date-released: 2026-11-30
+repository-code: "https://github.com/Crazykimwipe/five-n-plus-one-cycles"

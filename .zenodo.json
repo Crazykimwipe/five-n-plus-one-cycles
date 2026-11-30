@@ -1,0 +1,9 @@
+{
+  "title": "A finite lower bound on the odd period of a positive 5n+1 cycle",
+  "description": "Every positive cycle other than the three known cycles has at least 21,306 odd terms. Exact integer bounds, reproducible finite local-block certificates and an independent bounded-excursion search.",
+  "creators": [{"name": "Crazykimwipe"}],
+  "version": "1.0.0",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "other-closed"
+}
